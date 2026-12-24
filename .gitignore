@@ -39,5 +39,3 @@ run/
 repo/
 !**/src/**/repo/
 
-### 第三方依赖 jar（从 Modrinth 下载，不随源码分发）
-libs/
