@@ -1,0 +1,11 @@
+{
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {},
+  "requirements": [],
+  "rewards": {}
+}

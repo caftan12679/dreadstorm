@@ -1,0 +1,25 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    },
+    "tickStun": [
+      {
+        "needPower": false,
+        "stunValue": 15,
+        "tick": 3
+      },
+      {
+        "needPower": false,
+        "stunValue": 15,
+        "tick": 4
+      }
+    ]
+  },
+  "end_frame": 1537,
+  "motionLoc": "slashblade:combostate/motion.vmd",
+  "name": "dreadstorm.dread_storm/aerial_cleave_slash",
+  "priority": 80,
+  "start_frame": 1509
+}

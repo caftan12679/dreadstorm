@@ -1,0 +1,13 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    }
+  },
+  "end_frame": 1537,
+  "motionLoc": "slashblade:combostate/motion.vmd",
+  "name": "dreadstorm.dread_storm/aerial_rave_b4_end",
+  "priority": 80,
+  "start_frame": 1513
+}

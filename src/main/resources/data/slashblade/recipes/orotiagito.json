@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "conditions": [
+    {
+      "type": "forge:false"
+    }
+  ],
+  "category": "equipment",
+  "key": {},
+  "pattern": [
+    "A"
+  ],
+  "result": {
+    "count": 0,
+    "id": "minecraft:air"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    }
+  },
+  "end_frame": 1,
+  "motionLoc": "dreadstorm:vmd/dread_storm/rapid_slash.blade.vmd",
+  "name": "dreadstorm.dread_storm/rapid_slash_quick",
+  "priority": 70,
+  "start_frame": 0
+}

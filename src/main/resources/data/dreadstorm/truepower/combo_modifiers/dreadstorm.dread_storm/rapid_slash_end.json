@@ -1,0 +1,14 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    },
+    "clickSummonBlastSword": {}
+  },
+  "end_frame": 33,
+  "motionLoc": "dreadstorm:vmd/dread_storm/rapid_slash.blade.vmd",
+  "name": "dreadstorm.dread_storm/rapid_slash_end",
+  "priority": 70,
+  "start_frame": 9
+}

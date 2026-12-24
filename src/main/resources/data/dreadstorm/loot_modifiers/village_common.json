@@ -1,0 +1,48 @@
+{
+  "type": "dreadstorm:add_blade",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_plains_house"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_desert_house"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_savanna_house"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_snowy_house"
+        },
+        {
+          "condition": "forge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_taiga_house"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "blade": "slashblade:slashblade_wood",
+      "chance": 0.15
+    },
+    {
+      "blade": "slashblade:slashblade_white",
+      "chance": 0.075
+    },
+    {
+      "blade": "slashblade:slashblade_silverbamboo",
+      "chance": 0.05
+    },
+    {
+      "blade": "slashblade:slashblade_bamboo",
+      "chance": 0.075
+    }
+  ]
+}

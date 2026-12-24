@@ -1,0 +1,13 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": 0,
+      "jumpOnly": true
+    }
+  },
+  "end_frame": 79,
+  "motionLoc": "dreadstorm:vmd/dread_storm/combo_a4.blade.vmd",
+  "name": "dreadstorm.dread_storm/combo_a4_end",
+  "priority": 100,
+  "start_frame": 21
+}

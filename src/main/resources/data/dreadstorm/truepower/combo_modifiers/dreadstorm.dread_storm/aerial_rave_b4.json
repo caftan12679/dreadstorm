@@ -1,0 +1,25 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    },
+    "tickStun": [
+      {
+        "needPower": false,
+        "stunValue": 10,
+        "tick": 6
+      },
+      {
+        "needPower": false,
+        "stunValue": 10,
+        "tick": 7
+      }
+    ]
+  },
+  "end_frame": 1513,
+  "motionLoc": "slashblade:combostate/motion.vmd",
+  "name": "dreadstorm.dread_storm/aerial_rave_b4",
+  "priority": 80,
+  "start_frame": 1500
+}

@@ -1,0 +1,17 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    },
+    "jumpVelocityBoost": {
+      "duration": 3,
+      "multiplier": 1.1
+    }
+  },
+  "end_frame": 1713,
+  "motionLoc": "slashblade:combostate/motion.vmd",
+  "name": "dreadstorm.dread_storm/upper_slash_jump",
+  "priority": 90,
+  "start_frame": 1700
+}
