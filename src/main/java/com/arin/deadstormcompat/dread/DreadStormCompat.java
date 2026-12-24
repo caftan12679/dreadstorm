@@ -2,6 +2,7 @@ package com.arin.deadstormcompat.dread;
 
 import com.arin.deadstormcompat.DreadStorm;
 import mods.flammpfeil.slashblade.SlashBlade;
+import mods.flammpfeil.slashblade.entity.EntitySlashEffect;
 import mods.flammpfeil.slashblade.registry.combo.ComboState;
 import mods.flammpfeil.slashblade.util.AttackManager;
 import net.minecraft.resources.ResourceLocation;
@@ -30,19 +31,33 @@ public final class DreadStormCompat {
     public static final Function<LivingEntity, ResourceLocation> NONE_COMBO_FUNCTION = entity -> NONE_COMBO;
 
     /**
-     * 收刀音效动作：在第 0 tick 挥出一道 120° 的空刀光（只出声不判定），
+     * 收刀音效动作：在第 0 tick 借着拔刀剑的挥刀音效「唰」一声收刀，
      * 并按玩家蓄力程度微调音高。
+     *
+     * <p>注意原始实现（sbr_core 的 {@code SHEATH_SOUND_ACTION}）直接调了
+     * {@code AttackManager.doSlash}，那会真的生成一个 120° 的 EntitySlashEffect，
+     * 于是收刀时会多出一道明显的刀光（还可能带判定）。
+     * 这里保留音效，但生成后立刻把刀光压成不可见、零伤害、1 tick 消失。
      */
     public static final ComboState.TimeLineTickAction SHEATH_SOUND_ACTION =
             ComboState.TimeLineTickAction.getBuilder().put(0, DreadStormCompat::playSheathSound).build();
 
     private static void playSheathSound(LivingEntity entity) {
+        double pitch;
         if (entity instanceof Player player) {
             float scale = player.getAttackStrengthScale(0.5F);
-            AttackManager.doSlash(entity, 120.0F, false, false, (double) (0.2F + scale * scale * 0.8F));
+            pitch = 0.2F + scale * scale * 0.8F;
             player.resetAttackStrengthTicker();
         } else {
-            AttackManager.doSlash(entity, 120.0F, false, false, 1.0D);
+            pitch = 1.0D;
+        }
+
+        EntitySlashEffect slash = AttackManager.doSlash(entity, 120.0F, false, false, pitch);
+        if (slash != null) {
+            // 只留声音：隐藏刀光、去掉伤害、立刻消失
+            slash.setDamage(0.0D);
+            slash.setBaseSize(0.0F);
+            slash.setLifetime(1);
         }
         entity.swing(InteractionHand.MAIN_HAND);
     }
