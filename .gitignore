@@ -24,5 +24,3 @@ run
 # Files from Forge MDK
 forge*changelog.txt
 
-### 第三方依赖 jar（从 Modrinth 下载，不随源码分发）
-libs/
