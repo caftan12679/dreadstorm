@@ -1,0 +1,19 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    },
+    "tickSnapLockOn": [
+      {
+        "end": 2,
+        "start": 0
+      }
+    ]
+  },
+  "end_frame": 10,
+  "motionLoc": "dreadstorm:vmd/dread_storm/diving_star.blade.vmd",
+  "name": "dreadstorm.dread_storm/diving_star",
+  "priority": 80,
+  "start_frame": 0
+}

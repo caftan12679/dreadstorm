@@ -1,0 +1,72 @@
+{
+  "type": "dreadstorm:add_blade",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_toolsmith"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_weaponsmith"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "minecraft:chests/village/village_armorer"
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "blade": "slashblade:slashblade",
+      "chance": 0.025
+    },
+    {
+      "blade": "slashblade:muramasa",
+      "chance": 0.0125
+    },
+    {
+      "blade": "slashblade:yuzukitukumo",
+      "chance": 0.0175
+    },
+    {
+      "blade": "slashblade:fox_black",
+      "chance": 0.0175
+    },
+    {
+      "blade": "slashblade:fox_white",
+      "chance": 0.0175
+    },
+    {
+      "blade": "slashblade:tagayasan",
+      "chance": 0.0175
+    },
+    {
+      "blade": "slashblade:ruby",
+      "chance": 0.0175
+    },
+    {
+      "blade": "slashblade:slashblade_wood",
+      "chance": 0.15
+    },
+    {
+      "blade": "slashblade:slashblade_white",
+      "chance": 0.075
+    },
+    {
+      "blade": "slashblade:slashblade_silverbamboo",
+      "chance": 0.05
+    },
+    {
+      "blade": "slashblade:slashblade_bamboo",
+      "chance": 0.075
+    },
+    {
+      "blade": "slashblade:sabigatana",
+      "chance": 0.0175
+    }
+  ]
+}

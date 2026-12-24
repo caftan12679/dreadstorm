@@ -1,0 +1,13 @@
+{
+  "behavior": {
+    "cancelAction": {
+      "frame": -1,
+      "jumpOnly": false
+    }
+  },
+  "end_frame": 22,
+  "motionLoc": "dreadstorm:vmd/dread_storm/diving_star.blade.vmd",
+  "name": "dreadstorm.dread_storm/diving_star_loop",
+  "priority": 80,
+  "start_frame": 11
+}
